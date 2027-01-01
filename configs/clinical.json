@@ -1,0 +1,36 @@
+{
+  "folds": 5,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "rounds": 15,
+  "local_epochs": 2,
+  "n_slices": 8,
+  "crop_mm": 128,
+  "size": 160,
+  "batch": 8,
+  "lr": 5e-05,
+  "weight_decay": 0.05,
+  "dropout": 0.5,
+  "clip": 1.0,
+  "prox": 0.1,
+  "trained_blocks": 1,
+  "pretrained": true,
+  "fine_tuning_epochs": [
+    10,
+    30,
+    60
+  ],
+  "training_rates": [
+    0.15,
+    0.3,
+    0.45
+  ],
+  "local_patients": [
+    20,
+    40
+  ],
+  "draws": 2
+}

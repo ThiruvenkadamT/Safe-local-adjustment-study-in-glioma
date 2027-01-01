@@ -1,0 +1,14 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+results/
+work/
+new_predictions/
+scans/
+data/outside/
+*.nii
+*.nii.gz
+*.ckpt
+*.rda

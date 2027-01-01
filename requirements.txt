@@ -1,0 +1,11 @@
+torch==2.11.0
+torchvision==0.26.0
+numpy==2.4.6
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+nibabel==5.5.0
+joblib==1.6.0
+pyreadr==0.5.9
+huggingface_hub==2.9.0
+pytest==9.1.1

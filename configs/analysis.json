@@ -1,0 +1,53 @@
+{
+  "alpha": 0.1,
+  "wrong_by_points": 5.0,
+  "atrx_loss_codeleted": [
+    3,
+    169
+  ],
+  "atrx_loss_intact": [
+    191,
+    268
+  ],
+  "outside_groups": {
+    "local_patients": [
+      20,
+      40,
+      100
+    ],
+    "draws": 200,
+    "seed": 2026,
+    "hidden_share": {
+      "Complete": [
+        0,
+        0
+      ],
+      "Equal": [
+        0.4,
+        0.4
+      ],
+      "Moderate": [
+        0.2,
+        0.6
+      ],
+      "Strong": [
+        0.1,
+        0.9
+      ],
+      "Reverse": [
+        0.6,
+        0.2
+      ],
+      "Extreme": [
+        0,
+        0.95
+      ]
+    },
+    "criterion": 0.1,
+    "moved_log_odds": [
+      0,
+      -1,
+      1
+    ]
+  }
+}
